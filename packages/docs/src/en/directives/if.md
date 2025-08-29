@@ -15,6 +15,17 @@ Because of this difference in behavior, `x-if` should not be applied directly to
 </template>
 ```
 
+# x-if-else
+
+`x-if-else` is similar to `x-if`, but takes two child nodes. If the expression yields `true`, the first child is added, If the expression yields `false`, the second child is added.
+
+```alpine
+<template x-if-else="open">
+    <div>Open</div>
+    <div>Closed</div>
+</template>
+```
+
 > Despite not being included in the above snippet, `x-if` cannot be used if no parent element has `x-data` defined. [→ Read more about `x-data`](/directives/data)
 
 ## Caveats

@@ -17,6 +17,7 @@ import './x-show'
 import './x-for'
 import './x-ref'
 import './x-if'
+import './x-if-else'
 import './x-id'
 import './x-on'
 
